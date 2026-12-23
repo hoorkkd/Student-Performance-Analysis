@@ -20,9 +20,14 @@ https://zenodo.org/records/18338186
 - Used groupby to calculate mean and count.
 - Used NumPy for statistical analysis and normalization.
 
+
 ## Findings
+The dataset contains 6,607 student records and 20 columns.
 The average exam score was approximately 67.24.
-The highest recorded score was 101.
+The highest recorded exam score was 101.
+Students with high family income had the highest average exam score (67.84).
+The dataset contained missing values in three columns: Teacher_Quality, Parental_Education_Level, and Distance_from_Home.
+
 
 ## Limitation
 Missing categorical values were filled using the mode.
@@ -32,3 +37,4 @@ This may not represent each student's actual information.
 2. Install the required libraries:
    pip install pandas numpy
 3. Run the Python file:
+   python analysis.py
