@@ -4,7 +4,7 @@ import pandas as pd
 import numpy as np
 
 # 2. Read Dataset
-df = pd.read_csv("Student Performance Factors.csv")
+df = pd.read_csv("DATA/Student Performance Factors (1).csv")
 
 # 3. Display First 5 Rows
 print("First 5 Rows:")
