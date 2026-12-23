@@ -35,6 +35,9 @@ columns = [
     'Distance_from_Home'
 ]
 
+# Fill missing categorical values with the mode (most frequent value).
+# Mode is suitable for categorical columns because it replaces missing
+# values with the most common existing category.
 for col in columns:
     df_fill[col] = df_fill[col].fillna(df_fill[col].mode()[0])
 
