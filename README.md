@@ -38,3 +38,7 @@ This may not represent each student's actual information.
    pip install pandas numpy
 3. Run the Python file:
    python analysis.py
+   ## Assignment 4
+
+This phase extends the previous project and uses Git branches,
+commits, stashing, merging, and GitHub collaboration features.
