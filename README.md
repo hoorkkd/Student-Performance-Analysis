@@ -114,3 +114,5 @@ Using Pandas and NumPy makes data processing more efficient and reproducible.
 ## 10. AI Assistance
 
 AI tools were used to support code explanations, debugging, and documentation. The project code and results were reviewed during development.
+## Version Control
+This project uses Git branches and commits to track development changes and support reproducibility.
